@@ -1,16 +1,28 @@
+/* Project Standards:
+  - Logging standards
+  - Naming standards:
+      function, method, variable => CAMEL
+      class => PASCAL
+      folder => KEBAB
+      css => SNAKE
+  - Error handling
+  
+*/
+
+
 // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
 
 // MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 
-function palindromCheck(word: string): boolean {
-  const reversed = word.split("").reverse().join("");
-  return word === reversed;
-}
+// function palindromCheck(word: string): boolean {
+//   const reversed = word.split("").reverse().join("");
+//   return word === reversed;
+// }
 
-console.log(palindromCheck("dad")); // true
-console.log(palindromCheck("son")); // false
+// console.log(palindromCheck("dad")); // true
+// console.log(palindromCheck("son")); // false
 
 
 // TASK M: 
