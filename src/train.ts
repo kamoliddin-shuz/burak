@@ -8,11 +8,18 @@
   - Error handling
 */
 
-/*
+/* Request:
   Traditional Api
   Rest Api
   GraphQL Api
 */
+
+/* Frontend Development:
+  Traditional FD  =>  SSR  =>  EJS
+  Modern FD       =>  SPA  =>  REACT
+*/
+
+
 // TASK P:
 
 // Parametr sifatida yagona object qabul qiladigan function yozing.
@@ -20,11 +27,11 @@
 
 // MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
-function objectToArray(obj: Record<string, any>): [string, any][] {
-  return Object.entries(obj);
-}
+// function objectToArray(obj: Record<string, any>): [string, any][] {
+//   return Object.entries(obj);
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 
 // TASK O:
