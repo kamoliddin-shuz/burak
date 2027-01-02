@@ -25,6 +25,22 @@
 */
 
 
+// TASK R
+
+// Shunday function yozing, u string parametrga ega bo'lsin.
+// Agar argument sifatida berilayotgan string, "1 + 2" bo'lsa,
+// string ichidagi sonlarin yig'indisni hisoblab, number holatida qaytarsin
+
+// MASALAN: calculate("1 + 3"); return 4;
+// 1 + 3 = 4, shu sababli 4 natijani qaytarmoqda.
+
+function calculate(str: string): number {
+  const parts = str.split("+");
+  return Number(parts[0]) + Number(parts[1]);
+}
+
+console.log(calculate("1 + 3"));
+
 // TASK Q:
 
 // Shunday function yozing, u 2 ta parametrga ega bo'lib
@@ -35,13 +51,13 @@
 // MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
 // Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
 
-function hasProperty(obj: Record<string, any>, key: string): boolean {
-  return Object.prototype.hasOwnProperty.call(obj, key);
-}
+// function hasProperty(obj: Record<string, any>, key: string): boolean {
+//   return Object.prototype.hasOwnProperty.call(obj, key);
+// }
 
 
-console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); // true
-console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  // false
+// console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); // true
+// console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  // false
 
 
 // TASK P:
