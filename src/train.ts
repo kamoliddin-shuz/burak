@@ -8,16 +8,22 @@
   - Error handling
 */
 
-/* Request:
+/*
   Traditional Api
   Rest Api
   GraphQL Api
 */
 
-/* Frontend Development:
-  Traditional FD  =>  SSR  =>  EJS
-  Modern FD       =>  SPA  =>  REACT
+/*
+  Traditional FD   =>  SSR  =>  EJS
+  Modern FD        =>  SPA  =>  REACT
 */
+
+/*
+  request join
+  self destroy
+*/
+
 
 // TASK Q:
 
